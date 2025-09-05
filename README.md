@@ -6,12 +6,6 @@ This project implements the quantum teleportation protocol:
 - Ramu performs Bell-state measurement and sends classical bits to Shamu.
 - Shamu applies conditional gates to reconstruct D's state.
 
-## ✨ Features
-- Custom input state preparation (arbitrary single-qubit states).
-- Simulation with Aer (shots or statevector).
-- Circuit visualization and result histograms.
-- Interactive Jupyter notebook with step-by-step explanations.
-
 ## 🔧 Install
 ```bash
 python -m venv .venv
